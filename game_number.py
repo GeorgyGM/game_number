@@ -4,8 +4,8 @@ import random
 count = 1
 game_count = 0
 #print(pc_num)
-best_result = 101
-best_game=0
+#best_result = 101
+#best_game=0
 ugadal = 0
 ne_ugadal = 0
 while True:
@@ -21,9 +21,9 @@ while True:
         if pc_num == n:
             print(f"вы угадали за {count} раз")
             ugadal += 1
-            if best_result > count:
-                best_result = count
-                best_game=game_count
+ #           if best_result > count:
+  #              best_result = count
+   #             best_game=game_count
             break
         elif pc_num < n:
             print("загаданное число меньше")
@@ -34,6 +34,6 @@ while True:
     again = input("введите y если хотите сыграть еще? ")
     if again != "y":
         break
-print(f"ваш лучший результат {best_result} был в игре № {best_game}\n"
-      f"количество сыгранных партий {game_count}, угадали {ugadal} раз, не"
+print(#f"ваш лучший результат {best_result} был в игре № {best_game}\n"
+      f"количество сыгранных партий {game_count}, угадали {ugadal} раз, не "
       f"угадали {ne_ugadal} раз")
